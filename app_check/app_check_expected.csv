@@ -1,0 +1,9 @@
+file,truth,source,expected_prob_fake,expected_pred,original
+01_fairface_real.jpg,real,FairFace,0.003,real,76839.jpg
+02_fairface_real.jpg,real,FairFace,0.029,real,28311.jpg
+03_fairface_real.jpg,real,FairFace,0.0026,real,42517.jpg
+04_fairface_fake.jpg,fake,FairFace,1.0,fake,fairface_fake_01317.jpg
+05_fairface_fake.jpg,fake,FairFace,1.0,fake,fairface_fake_01509.jpg
+06_fairface_fake.jpg,fake,FairFace,0.9872,fake,fairface_fake_00947.jpg
+07_celebdf_real.jpg,real,Celeb-DF,0.0024,real,00220_face_12503.jpg
+08_celebdf_fake.jpg,fake,Celeb-DF,0.9413,fake,id20_id31_0006_face_8007.jpg
