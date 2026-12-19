@@ -1,6 +1,5 @@
-```txt
+txt
 streamlit==1.66.1
 tensorflow==2.21.0
 numpy==2.5.4
 Pillow==13.0.0
-```
