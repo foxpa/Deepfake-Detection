@@ -1,2 +1,10 @@
 *.keras
-/VerifyMy
+.venv/
+__pycache__/
+*.pyc
+.env
+my_test/
+app_check/
+*.docx
+*.ipynb
+VerifyMy/
